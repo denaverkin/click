@@ -1,0 +1,33 @@
+{% load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/click.css' %}">
+    <title>click</title>
+</head>
+<body>
+    <h1>Click</h1>
+    <div class = 'content'>
+        <div class = 'frame-block'>
+            <div class = 'frame-row'>
+                <div class = 'frame'></div>
+                <div class = 'frame'></div>
+                <div class = 'frame'></div>
+            </div>
+            <div class = 'frame-row'>
+                <div class = 'frame'></div>
+                <div class = 'frame'></div>
+                <div class = 'frame'></div>
+            </div>
+            <div class = 'frame-row'>
+                <div class = 'frame'></div>
+                <div class = 'frame'></div>
+                <div class = 'frame'></div>
+            </div>
+            <button class = 'reset'>Закрити все</button>
+        </div>
+    </div>
+    <script src="{% static 'js/click.js' %}"></script>
+</body>
+</html>
